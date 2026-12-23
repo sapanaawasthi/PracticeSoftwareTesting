@@ -7,11 +7,14 @@ const { AuthApi } = require('./AuthApi');
 const test = base.test.extend({
   testUser: async ({ request }, use) => {
     const auth = new AuthApi(request);
+    
     const user = await auth.registerUser();
-    await use(user);
+
   },
 });
 
 const expect = base.expect;
 
 module.exports = { test, expect };
+
+//exports.customtest= base.test.extend(

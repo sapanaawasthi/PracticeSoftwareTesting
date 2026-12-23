@@ -1,7 +1,7 @@
 const { test, expect } = require('../Util/Fixture');
 const { POManager } = require('../pageObjects/POManager');
 
-test.describe('Practice Software Testing — POM', () => 
+test.describe('Ankur — POM', () => 
   {
   test('fresh user: API register + UI login', async ({ page, testUser }) => {
     const poManager = new POManager(page);

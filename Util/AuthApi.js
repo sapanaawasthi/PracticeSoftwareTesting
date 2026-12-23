@@ -14,7 +14,8 @@ class AuthApi {
     const user = newTestUser();
     const payload = { ...user.payload, ...overrides };
 
-    const response = await this.request.post(`${API_BASE}/users/register`, {
+    const response = await this.request.post(`${API_BASE}/users/register`, 
+      {
       data: payload,
     });
 

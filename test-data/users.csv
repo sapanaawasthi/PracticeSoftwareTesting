@@ -1,0 +1,4 @@
+id,name,role,status
+101,Rahul,Admin,ACTIVE
+102,Priya,Editor,ACTIVE
+103,Amit,Viewer,PENDING

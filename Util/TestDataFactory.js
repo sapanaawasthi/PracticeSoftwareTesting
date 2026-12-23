@@ -16,13 +16,16 @@ function buildRegistrationPayload(email, password = DEFAULT_PASSWORD) {
       state: 'New York',
       country: 'US',
       postal_code: '10001',
-    },
-  };
+             },
+         };
 }
 
 function uniqueEmail() {
   const token = `${Date.now()}-${randomBytes(3).toString('hex')}`;
+  console.log(`pw.pom+${token}@mailinator.com`);
   return `pw.pom+${token}@mailinator.com`;
+ // `'pw.pom'+'${token}@mailinator.com'`
+  
 }
 
 function newTestUser() {
